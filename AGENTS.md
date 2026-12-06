@@ -58,3 +58,7 @@ Agent 直接翻译游戏时加载 [FVN 翻译 skill](skills/fvn-translate/SKILL.
    - Agent 只输出任务对应译文，程序导入 FTIF、追加 revision、校验和打包；不通过 Provider/API 翻译。
    - 下载、原游戏、译文、运行记录放忽略的 `work/`；补丁和说明放忽略的 `output/`。这些产物不提交到仓库。
    - 未收录的 Ren’Py 使用通用 Adapter；其他可读 UTF-8 格式使用明确剧情 span map，不扫描所有引号猜剧情。
+
+10. Git 同步
+    - 用户已持续授权 `SousukeFang/FVN_translation_tools` 后续更新完成相应检查后直接提交并同步到远端 `main`，不创建 Pull Request；常规同步无需重复确认。
+    - 具体流程见 [skill 的 Git 同步规则](skills/fvn-translate/SKILL.md#本仓库的-git-同步规则)。同步时保留本地已有工作和远端新提交，不强制覆盖；完成后核对远端提交。

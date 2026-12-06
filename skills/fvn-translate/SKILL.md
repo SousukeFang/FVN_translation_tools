@@ -9,6 +9,14 @@ description: Translate a furry visual novel directly with an Agent into any requ
 
 Agent 处理语义、人物口吻、术语与审校；程序处理定位、分批、导入、校验、回写和打包。使用本 skill 所在的完整仓库，执行 `uv sync --extra dev`；没有 uv 时执行 `python -m pip install -e .`。
 
+## 本仓库的 Git 同步规则
+
+用户已对 `SousukeFang/FVN_translation_tools` 明确授予持续授权：后续仓库更新完成相应检查后，直接提交并同步到远端 `main`，不创建 Pull Request，也不以待合并分支作为交付结果。常规更新无需再次确认是否同步到 `main`。
+
+同步前检查本地改动和远端 `main`，保留用户已有工作与远端的新提交；远端前进时先整合，再正常同步，不强制覆盖提交。同步后核对远端提交与本次修改一致。
+
+此规则仅适用于上述仓库，其他仓库遵循各自约定。
+
 ## 1. 识别输入与参考规则
 
 确认游戏版本、平台、原文语言和用户目标语言，以及本次接受的翻译、保留和交付范围。语言不局限于英语和中文。下载、解包、真实游戏文本和译文放仓库忽略的 `work/<game>/`，交付文件放忽略的 `output/<game>/<language>/`。
